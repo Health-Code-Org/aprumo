@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+# Dados locais de cada integrante (gerados ao rodar o app)
+aprumo.db
+config.json
+aprumo_erros.log
+
+# Saida do PyInstaller
+build/
+dist/
+*.spec
+
+# Material de apoio para atualizar o GitHub (não vai para o repositório)
+_github/
+.claude/
